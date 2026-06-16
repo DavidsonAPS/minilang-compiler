@@ -2,13 +2,12 @@
 
 ## Disciplina
 
-Teoria da Computação
+Teoria da Computação e Compiladores
 
 ## Projeto
 
 Desenvolvimento de um compilador simplificado para a linguagem MiniLang
 
----
 
 # 1. INTRODUÇÃO
 
@@ -64,9 +63,9 @@ O projeto foi desenvolvido utilizando:
 
 # 4. FUNCIONAMENTO DO COMPILADOR
 
-O compilador foi dividido em cinco etapas principais:
+O compilador tem divisão em cinco etapas principais:
 
-```txt id="jlwm122"
+
 Código Fonte
 ↓
 Análise Léxica
@@ -78,7 +77,7 @@ Análise Semântica
 Código Intermediário
 ↓
 Execução
-```
+
 
 ---
 
@@ -88,13 +87,11 @@ A análise léxica é responsável por transformar o código fonte em tokens.
 
 Exemplo:
 
-```python id="jlwm123"
 x = 10 + 5
-```
 
 Saída:
 
-```python id="jlwm124"
+
 [
  ('ID', 'x'),
  ('ASSIGN', '='),
@@ -102,7 +99,7 @@ Saída:
  ('PLUS', '+'),
  ('NUMBER', '5')
 ]
-```
+
 
 O lexer utiliza expressões regulares para reconhecer padrões válidos da linguagem.
 
@@ -126,15 +123,15 @@ A análise sintática verifica se a estrutura do programa está correta.
 
 Exemplo válido:
 
-```python id="jlwm125"
+
 x = 10
-```
+
 
 Exemplo inválido:
 
-```python id="jlwm126"
+
 x + = 10
-```
+
 
 O parser verifica:
 
@@ -156,9 +153,9 @@ A análise semântica verifica se o código possui significado válido dentro do
 
 Exemplo inválido:
 
-```python id="jlwm127"
+
 y = x + 5
-```
+
 
 Nesse caso, a variável `x` não foi declarada anteriormente.
 
@@ -181,14 +178,14 @@ Após as validações, o compilador gera um código intermediário semelhante a 
 
 Exemplo:
 
-```assembly id="jlwm128"
+
 LOAD 10
 STORE x
 LOAD x
 ADD 5
 STORE y
 PRINT y
-```
+
 
 Essa etapa aproxima o funcionamento do projeto de compiladores reais.
 
@@ -200,17 +197,17 @@ A etapa de execução interpreta as instruções da MiniLang.
 
 Exemplo:
 
-```python id="jlwm129"
+
 x = 10
 y = x + 5
 print(y)
-```
+
 
 Resultado:
 
-```txt id="jlwm130"
+
 15
-```
+
 
 ### Conceito Aplicado
 
@@ -241,45 +238,44 @@ A interface gráfica tornou o projeto mais intuitivo e interativo.
 
 ## 11.1 Código Válido
 
-```python id="jlwm131"
+
 x = 10
 y = x + 5
 print(y)
-```
+
 
 Resultado:
 
-```txt id="jlwm132"
+
 15
-```
+
 
 ---
 
 ## 11.2 Erro Sintático
 
-```python id="jlwm133"
+
 x + = 10
-```
+
 
 Resultado:
 
-```txt id="jlwm134"
 Erro de sintaxe
-```
+
 
 ---
 
 ## 11.3 Erro Semântico
 
-```python id="jlwm135"
+
 y = x + 5
-```
+
 
 Resultado:
 
-```txt id="jlwm136"
+
 Erro semântico: variável "x" não definida
-```
+
 
 ---
 

@@ -20,11 +20,9 @@ O objetivo é demonstrar, na prática, conceitos fundamentais da Teoria da Compu
 
 Exemplo de código:
 
-```python
 x = 10
 y = x + 5
 print(y)
-```
 
 ---
 
@@ -42,14 +40,14 @@ print(y)
 
 # Estrutura do Projeto
 
-```bash
+
 lexer.py
 parser.py
 semantic.py
 intermediate.py
 executor.py
 main.py
-```
+
 
 ---
 
@@ -61,13 +59,13 @@ Responsável por transformar o código fonte em tokens.
 
 Exemplo:
 
-```python
+
 x = 10 + 5
-```
+
 
 Saída:
 
-```python
+
 [
  ('ID', 'x'),
  ('ASSIGN', '='),
@@ -75,7 +73,7 @@ Saída:
  ('PLUS', '+'),
  ('NUMBER', '5')
 ]
-```
+
 
 Conceitos aplicados:
 
@@ -112,14 +110,12 @@ Conceitos aplicados:
 
 Exemplo:
 
-```assembly
 LOAD 10
 STORE x
 LOAD x
 ADD 5
 STORE y
 PRINT y
-```
 
 ---
 
@@ -158,6 +154,10 @@ py main.py
 
 ---
 
-# Autor
+# Autores
 
-Projeto acadêmico desenvolvido para a disciplina de Teoria da Computação.
+Davidson Augusto Pereira de Sousa - 12824126439
+Kaio Brito Alencar Medeiros - 12825211406
+João Paulo de Lima Félix- 12824127355
+Jardeson Dhyego Borges de Sá - 12824126522
+Gabriel Freire Bacelar Huhn - 12823131767
